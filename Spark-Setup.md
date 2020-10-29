@@ -1,0 +1,1 @@
+I used this tutorial: [https://phoenixnap.com/kb/install-spark-on-ubuntu](https://phoenixnap.com/kb/install-spark-on-ubuntu)
